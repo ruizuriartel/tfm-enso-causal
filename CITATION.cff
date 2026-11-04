@@ -16,9 +16,7 @@ identifiers:
     value: 10.5281/zenodo.23675474
     description: "Versión v1.0.0 archivada en Zenodo"
 abstract: >-
-  Código con el que se obtienen los resultados, tablas y figuras del Trabajo de Fin de Máster
-  del Máster en Matemática y Computación de la Universidad de Cantabria. Estudia si la estructura
-  causal de la respuesta atmosférica a ENSO cambia bajo calentamiento global, aplicando PCMCI+
+  Código con el que se obtienen los resultados, tablas y figuras del Trabajo de Fin de Máster del Máster Universitario en Matemáticas y Computación de la Universidad de Cantabria. Estudia si la estructura causal de la respuesta atmosférica a ENSO cambia bajo calentamiento global, aplicando PCMCI+
   (tigramite) a ocho nodos climáticos construidos a partir de observaciones y reanálisis y de
   siete modelos CMIP6, en el periodo histórico y en los escenarios SSP2-4.5 y SSP5-8.5.
 keywords:

@@ -1,6 +1,6 @@
 # Estructura causal de la respuesta atmosférica a ENSO bajo calentamiento global en observaciones y modelos CMIP6
 
-Código del Trabajo de Fin de Máster del Máster en Matemática y Computación, Universidad de Cantabria.
+Código del Trabajo de Fin de Máster del Máster Universitario en Matemáticas y Computación, Universidad de Cantabria.
 
 **Autora:** Laura Ruiz Uriarte  
 **Director:** Roberto Suárez-Moreno
