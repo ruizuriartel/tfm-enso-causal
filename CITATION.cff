@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Si usas este código, cítalo con los datos de este archivo. Si además usas PCMCI+, cita también a los autores de tigramite (Runge, 2020; Runge et al., 2019)."
-title: "Código del TFM: Estructura causal de la respuesta atmosférica a ENSO bajo calentamiento global en observaciones y modelos CMIP6"
+title: "Código del TFM: Inferencia de grafos causales para la respuesta atmosférica a ENSO bajo calentamiento global en observaciones y modelos CMIP6"
 type: software
 authors:
   - family-names: "Ruiz Uriarte"
@@ -16,9 +16,7 @@ identifiers:
     value: 10.5281/zenodo.23675474
     description: "Versión v1.0.0 archivada en Zenodo"
 abstract: >-
-  Código con el que se obtienen los resultados, tablas y figuras del Trabajo de Fin de Máster del Máster Universitario en Matemáticas y Computación de la Universidad de Cantabria. Estudia si la estructura causal de la respuesta atmosférica a ENSO cambia bajo calentamiento global, aplicando PCMCI+
-  (tigramite) a ocho nodos climáticos construidos a partir de observaciones y reanálisis y de
-  siete modelos CMIP6, en el periodo histórico y en los escenarios SSP2-4.5 y SSP5-8.5.
+  Código con el que se obtienen los resultados, tablas y figuras del Trabajo de Fin de Máster del Máster Universitario en Matemáticas y Computación de la Universidad de Cantabria. Estudia si la estructura causal de la respuesta atmosférica a ENSO cambia bajo calentamiento global, aplicando PCMCI+ (tigramite) a ocho nodos climáticos construidos a partir de observaciones y reanálisis y de siete modelos CMIP6, en el periodo histórico y en los escenarios SSP2-4.5 y SSP5-8.5.
 keywords:
   - inferencia causal
   - PCMCI+
